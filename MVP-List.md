@@ -11,9 +11,9 @@
 + user can follow other user's albums/profile.
 #### 5. Home Feed (10/15/18, 1 day)
 + user can see a collection of newly posted pictures from users they've followed.
-#### 6. Profile Page (10/16/18, 1 day)
+#### 6. Profile Page (10/16/18, 2 day)
 + user can see and access their picture albums
-#### 7. Production README (10/17/18, 1 day)
-#### bonus. Discover (10/18/18, 1 day)
-+ randomly selects a collection of pictures from database
+#### 7. Production README (10/18/18, 1 day)
+#### bonus: Discover
++ randomly selects a collection of pictures from database to display
 
