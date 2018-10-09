@@ -11,9 +11,9 @@ OSnap is a clone of 500px, a picture sharing website. Here, users can upload and
 + user can post pictures with their account when logged in.
 #### 4. Follows (10/14/18, 1 day)
 + user can follow other user's albums/profile.
-#### 5. Home Feed (10/15/18, 1 day)
+#### 5. Home Feed (10/15/18, 2 day)
 + user can see a collection of newly posted pictures from users they've followed.
-#### 6. Profile Page (10/16/18, 2 day)
+#### 6. Profile Page (10/17/18, 1 day)
 + user can see and access their picture albums
 #### 7. Production README (10/18/18, 1 day)
 #### bonus: Discover
