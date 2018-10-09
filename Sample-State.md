@@ -37,6 +37,11 @@ Sample state:
                   userId: 4,
                   followerId: [1,10]
                  }
+          UI: {
+            1: {
+             loading: true,
+             modal: false
+               }
            errors: {
               login: ["Invalid Credentials"],
               signup: ["Make sure all the fields are filled out"],
