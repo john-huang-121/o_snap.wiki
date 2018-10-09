@@ -1,3 +1,25 @@
+Component organization tree:
+
++ `Root`
+  - `App`
+    + `Nav bar` (includes user auth)
+    + `(components` render here)
+    + `Footer` (for pages without infinite scroll)
+
+Possible Components
+1. `/photo/:id/edit`
+   + `EditPhotoForm`
+2. `/photo/new`
+   + `CreatePhotoForm`
+3. `/photo/:id`
+   + `PhotoShow`
+4. `Login/Signup`
+   + `SessionForm`
+5. `user/:id`
+   + `UserShow`
+6. `/search?`
+   + `SearchBar`
+
 frontend routes
 
 + `/photo/:id` - access a particular photo
@@ -15,17 +37,3 @@ bonus - discover routes
 + `/popular`
 + `/upcoming`
 + `/fresh`
-
-Possible Components
-1. `/photo/:id/edit`
-+ `EditPhotoForm`
-2. `/photo/new`
-+ `CreatePhotoForm`
-3. `/photo/:id`
-+ `PhotoShow`
-4. `Login/Signup`
-+ `SessionForm`
-5. `user/:id`
-+ `UserShow`
-6. `/search?`
-+ ??
