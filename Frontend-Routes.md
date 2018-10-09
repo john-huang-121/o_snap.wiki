@@ -29,7 +29,7 @@ frontend routes
 + `/login` - login to an account
 + `/signup` - create a new user
 + `/search?` - search functionality
-+ `about.500px.com/` - about the site
++ `/about` - about the site
 
 bonus - discover routes
 
