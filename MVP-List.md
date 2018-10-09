@@ -1,5 +1,7 @@
 ## MVP Checklist
 
+OSnap is a clone of 500px, a picture sharing website. Here, users can upload and share their photos with the world and view other photos users . Users can also follow other users and view their new uploaded pictures.
+
 #### 1. New account creation, login, logout, and demo (10/09/18, 2 days)
 + user can create an account, login to their account, and logout when finished.
 + user can demo the site as a fake user.
