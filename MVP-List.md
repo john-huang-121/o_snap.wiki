@@ -18,4 +18,6 @@ OSnap is a clone of 500px, a picture sharing website. Here, users can upload and
 #### 7. Production README (10/18/18, 1 day)
 #### bonus: Discover
 + randomly selects a collection of pictures from database to display
+#### bonus: Search
++ allows users to search for a category of photos
 
