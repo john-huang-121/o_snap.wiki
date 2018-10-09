@@ -23,6 +23,7 @@ Database Schema
 | `updated_at` | datetime | not null |
 
 + user_id references users table
++ active_storage association for pictures
 
 ## `Follows`
 
