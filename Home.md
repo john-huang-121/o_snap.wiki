@@ -1,6 +1,8 @@
-Welcome to the OSnap wiki!
+# Welcome to the OSnap wiki!
 
-# OSnap Design Documents
+This is a clone of 500px, feel free to browse the links provided.
+
+## OSnap Design Documents
 
 + [MVP list](MVP-list)
 + [Schema](Schema)
