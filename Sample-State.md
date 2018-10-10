@@ -45,10 +45,10 @@ Sample state:
              }
       },
       errors: {
-              login: ["Invalid Credentials"],
-              signup: ["Make sure all the fields are filled out"],
+          login: ["Invalid Credentials"],
+          signup: ["Make sure all the fields are filled out"],
               },
       session: { 
-              currentUserId: 19
+          currentUserId: 19
               }
     }
