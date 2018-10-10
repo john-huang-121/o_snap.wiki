@@ -34,3 +34,4 @@ Database Schema
 | `follower_id` | integer | not null, indexed, unique, foreign_key |
 
 + user_id and follower_id references users table
++ index on [:user_id, :follower_id], unique: true
