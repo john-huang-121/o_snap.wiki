@@ -1,15 +1,16 @@
-Background
+# SimplyTravel
 
-SimplyTravel is a travel planning application where users are able to drop a location pin anywhere in the world and the app will supply the cheapest and most streamlined way to arrive at that location without the hassle of extensive research. All a user needs to do is drop a pin and go.
+SimplyTravel is a travel planning application where users are able to drop a location pin anywhere in the world and the app will supply the cheapest and most streamlined way to arrive at that location without the hassle of extensive research. All a user needs to do is drop a pin and go. Check out the site below:
 
-Overview
+[Live Site](#)
 
-SimplyTravel will query multiple APIs in sites like Google, Mashery.com, and Flightradar24, with user input specifications,
-parse through returned data, and calculate the best combination to reach user destination. Once the user has selected and set a destination, the app will begin route guidance and lead the user turn-by-turn whether its through airlines, ground-transportation, or simply on foot. SimplyTravel will also include recommendations for stay and local attractions in the selected area, reducing the stresses associated with travel planning.
+## Background and Overview
 
-Functionality and MVP
+SimplyTravel is a MERN stack project aimed at simplifying the way people think about traveling by eliminating the tedious process of planning their own itinerary and instead be offered an optimal route. This is accomplished through multiple APIs queries with user input specifications, which the application will parse through and calculate the best combination to reach user destination. Once the user has selected and set a destination, the app will begin route guidance and lead the user turn-by-turn whether it's through airlines, ground-transportation, or simply on foot. SimplyTravel will also include recommendations for stay and local attractions in the selected area, reducing the stresses associated with travel planning.
 
-### **2. Account creation, logging in(user), guest/demo (10/21/2018 - 10/22/2018)**
+## Functionality and MVP
+
+#### **2. Account creation, logging in(user), guest/demo (10/21/2018 - 10/22/2018)**
 * New users can sign up
 * Existing users can log in and log out (user auth)
 * Users can use a demo log in to check out site
@@ -17,7 +18,7 @@ Functionality and MVP
 * Smooth bug-free navigation
 * Adequate Styling
 
-### *3. API calls / mapping (10/23/2018 - 10/25/2018)**
+#### *3. API calls / mapping (10/23/2018 - 10/25/2018)**
 * Establish API calls for maps (google maps)
 * Establish API calls for transportation (google maps)
 * Establish API calls for airlines (skyscanner)
@@ -26,14 +27,14 @@ Functionality and MVP
 * Adequate Styling
 * Seed data for demo
 
-### **4. Events (10/13/2018 - 10/14/2018)**
+#### **4. Events (10/13/2018 - 10/14/2018)**
 * Logged in users can save their specific events they have searched before
 * Logged in users can delete saved events
 * Smooth bug-free navigation
 * Adequate Styling
 * Seed data for demo
 
-### Required Features: 
+#### Required Features: 
 * API Calls (mapping, transportation, airlines)
 * Events
 * Search
@@ -42,7 +43,7 @@ Functionality and MVP
 
 Backend:
 
-## API Endpoints
+### API Endpoints
 
 **`users`**
 * GET /api/users - User Sign Up form
@@ -79,7 +80,7 @@ Frontend:
  * `/events - A list of all Events that a user can choose from`
    * `/:eventId - Demonstrates an existing Event by clicking`
 
-Technologies and Technical Challenges
+## Technologies and Technical Challenges
 
 MongoDB - NoSQL database in mLab
 JavaScript - programming language
@@ -90,7 +91,7 @@ Amadeus API - Obtaining an API key to access flight pricing and data
 Flightradar24 API - Obtaining an API key to access live flight tracking
 Mashery API - Obtaining an API key to access flight pricing and data
 
-Things Accomplished Over the Weekend
+## Things Accomplished Over the Weekend
 
 1) Finalized project proposal and app functionalities goals at completion of project
 2) Completed User Authentication(login/sign in/log out)
@@ -98,15 +99,15 @@ Things Accomplished Over the Weekend
 4) Completed README for project's github
 5) Delegated duties to each team member for the project's duration
 
-Group Members and Work Breakdown
+## Group Members and Work Breakdown
 
 john - flight
 henry - hotels
 alejandro - transportation (ie trains and cars)
 jorge - user auth and backend, data compilation
 
-Plan for getting users and reviews
+## Plan for getting users and reviews
 
 henry
 
-wireframe
+## wireframe
