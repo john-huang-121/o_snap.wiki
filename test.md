@@ -6,7 +6,7 @@ SimplyTravel is a travel planning application where users are able to drop a loc
 
 ## Background and Overview
 
-SimplyTravel is a MERN stack project aimed at simplifying the way people think about traveling by eliminating the tedious process of planning their own itinerary and instead be offered an optimal route. This is accomplished through multiple APIs queries with user input specifications, which the application will parse through and calculate the best combination to reach user destination. Once the user has selected and set a destination, the app will begin route guidance and lead the user turn-by-turn whether it's through airlines, ground-transportation, or simply on foot. SimplyTravel will also include recommendations for stay and local attractions in the selected area, reducing the stresses associated with travel planning.
+SimplyTravel is a MERN stack (MongoDB, Express, React, and Node) project aimed at simplifying the way people think about traveling by eliminating the tedious process of planning their own itinerary and instead be offered an optimal route. This is accomplished through multiple APIs queries with user input specifications, which the application will parse through and calculate the best combination to reach user destination. Once the user has selected and set a destination, the app will begin route guidance and lead the user turn-by-turn whether it's through airlines, ground-transportation, or simply on foot. SimplyTravel will also include recommendations for stay and local attractions in the selected area, reducing the stresses associated with travel planning.
 
 ## Functionality and MVP
 
@@ -82,14 +82,22 @@ Frontend:
 
 ## Technologies and Technical Challenges
 
-MongoDB - NoSQL database in mLab
-JavaScript - programming language
-Git - version control software for team collaboration
-Heroku - deployment of application to the internet
-Google API - Obtaining an API key to access transporation guidance
-Amadeus API - Obtaining an API key to access flight pricing and data
-Flightradar24 API - Obtaining an API key to access live flight tracking
-Mashery API - Obtaining an API key to access flight pricing and data
+Coded in javascript, some of the technologies featured in SimplyTravel includes:
+
+#### Backend
+
+* MongoDB - NoSQL database in mLab to save user information 
+* Express - Router to handle API calls to the database
+* Git - version control software for team collaboration
+* Heroku - deployment of application to the internet
+* Google API - Obtaining an API key to access transporation guidance
+* Amadeus API - Obtaining an API key to access flight pricing and data
+* Flightradar24 API - Obtaining an API key to access live flight tracking
+* Mashery API - Obtaining an API key to access flight pricing and data
+
+#### Frontend
+
+* React Native with Redux/Node.js - 
 
 ## Things Accomplished Over the Weekend
 
@@ -108,6 +116,6 @@ jorge - user auth and backend, data compilation
 
 ## Plan for getting users and reviews
 
-henry
+Our comprehensive plan for obtaining users for our application is first through the proposition of popular travel resources such as TripAdvisor and travel content creators such as Travel + Leisure and AFAR magazines. By reaching out and requesting an opportunity to present our application and its features, we hope to be mentioned or featured in their content as a great upcoming, and free travel planning alternative for users. Secondly, we will build a social media presence by using popular apps such as a Twitter and Facebook to create interest in the application and build brand awareness. Last but not least, we will market ourselves on the Apple and Android App stores to build the user base and brand awareness.
 
 ## wireframe
