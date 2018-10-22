@@ -27,7 +27,7 @@ SimplyTravel is a MERN stack (MongoDB, Express, React, and Node) project aimed a
 * Adequate Styling
 * Seed data for demo
 
-#### **4. Events (10/13/2018 - 10/14/2018)**
+#### **4. Events (10/26/2018 - 10/29/2018)**
 * Logged in users can save their specific events they have searched before
 * Logged in users can delete saved events
 * Smooth bug-free navigation
@@ -97,7 +97,7 @@ Coded in javascript, some of the technologies featured in SimplyTravel includes:
 
 #### Frontend
 
-* React Native with Redux/Node.js - 
+* React Native with Redux/Node.js - Handle user input/pin and seamless transition through web pages. Also allows users to access their saved history
 
 ## Things Accomplished Over the Weekend
 
@@ -109,10 +109,24 @@ Coded in javascript, some of the technologies featured in SimplyTravel includes:
 
 ## Group Members and Work Breakdown
 
-john - flight
-henry - hotels
-alejandro - transportation (ie trains and cars)
-jorge - user auth and backend, data compilation
+#### 10/21/2018 - 10/22/2018
+* Account creation, logging in(user), guest/demo, basic styling (Jorge)
+* Investigate Google API calls and data (Alejandro)
+* Investigate Flight API calls and data (John)
+* Investigate Hotel and events API calls and data (Henry)
+
+#### 10/23/2018 - 10/25/2018
+* Establish API calls for maps and transportation (Alejandro)
+* Establish API calls for airlines (John)
+* Establish API calls for hotel and events (Henry)
+* Adequate Styling (Jorge)
+* Seed data for demo (Whoever finishes early)
+
+#### 10/26/2018 - 10/28/2018
+* Comb through app for bugs (John)
+* Style application (Jorge)
+* Seed more data (Alejandro)
+* Test UI and search queries (Henry)
 
 ## Plan for getting users and reviews
 
